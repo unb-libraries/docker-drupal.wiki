@@ -1,4 +1,4 @@
-# Quickstart : Docker Drupal Development
+# Easy Drupal Development with Docker-Compose
 ## Introduction
 This wiki provides a method to quickly get started with Drupal development in docker by using docker and docker-compose.
 
