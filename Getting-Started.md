@@ -60,6 +60,9 @@ Or stopped with:
 > docker-compose stop
 ```
 
+## Access the Drupal instance
+The instance can be accessed via the VirtualBox VM that runs the docker commands. This is typically 192.168.99.100.
+
 ## Destroy everything and starting over
 ```
 > docker-compose rm
