@@ -8,11 +8,11 @@ Create a new folder on your computer. Inside that folder, create a file named _d
 
 ```
 dnsdock:
- image: tonistiigi/dnsdock
- volumes:
- - /var/run/docker.sock:/run/docker.sock
- ports:
- - 172.17.42.1:53:53/udp
+  image: tonistiigi/dnsdock
+  volumes:
+    - /var/run/docker.sock:/run/docker.sock
+  ports:
+    - 172.17.42.1:53:53/udp
 mysql:
   image: mysql
   command: mysqld --skip-name-resolve
@@ -42,9 +42,17 @@ drupal:
     - DNSDOCK_IMAGE=drupal
 ```
 
-Save the file. Run:
+Save the file.
 
+## Starting the Stack
 ```
-docker-compose build
-docker-compose up
+> docker-compose up
+```
+
+## Stopping the Stack
+CONTROL-C
+
+## Destroying and starting over
+```
+> docker-compose rm
 ```
