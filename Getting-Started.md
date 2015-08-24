@@ -66,3 +66,7 @@ Or stopped with:
 Going to remove drupaldev_drupal_1, drupaldev_mysql_1, drupaldev_dnsdock_1
 Are you sure? [yN] y
 ```
+
+## Persist Data
+By default, docker-compose will store the files persistently for you until you issue `docker-compose rm`. They are stored in an internally managed path. These paths are not usually convenient. Continue onto 
+[Persisting Data](https://github.com/unb-libraries/docker-drupal/wiki/Persistence-of-Data).
