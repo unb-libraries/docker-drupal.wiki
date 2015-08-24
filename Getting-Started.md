@@ -60,7 +60,7 @@ Or stopped with:
 > docker-compose stop
 ```
 
-### Destroy everything and starting over
+## Destroy everything and starting over
 ```
 > docker-compose rm
 Going to remove drupaldev_drupal_1, drupaldev_mysql_1, drupaldev_dnsdock_1
