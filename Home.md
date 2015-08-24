@@ -89,7 +89,7 @@ Are you sure? [yN] y
 ```
 
 ### Mounting Local Files Into Containers
-If you wish to have the files quickly available, consider adding volume statements to the docker-compose.yml file that mounts local storage inside the container.
+If you wish to have the files quickly available, consider adding volume statements to the docker-compose.yml file that mounts local storage inside the container. As an example:
 
 
 ```
