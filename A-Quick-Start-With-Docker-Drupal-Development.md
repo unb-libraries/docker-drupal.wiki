@@ -6,7 +6,7 @@ Ensure that [Docker Toolbox](https://www.docker.com/toolbox) is installed.
 ## Quick Start
 Create a new folder on your computer. Inside that folder, create a file named _docker-compose.yml_
 
-'''
+```
 dnsdock:
  image: tonistiigi/dnsdock
  volumes:
@@ -40,11 +40,11 @@ drupal:
     - DRUPAL_DB_PASSWORD=drupal
     - DNSDOCK_NAME=drupal
     - DNSDOCK_IMAGE=drupal
-'''
+```
 
 Save the file. Run:
 
-'''
+```
 docker-compose build
 docker-compose up
-'''
+```
