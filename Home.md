@@ -133,3 +133,6 @@ drupal:
     - DNSDOCK_IMAGE=drupal
   volumes:
     - ./data/drupal:/var/www/html
+```
+
+The command `docker-compose rm` will no longer remove the database or webtree. Files may be edited in `./data/drupal' with your favourite IDE. 
