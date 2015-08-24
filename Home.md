@@ -16,67 +16,7 @@ Ensure that [Docker Toolbox](https://www.docker.com/toolbox) is installed.
 ### Linux
 Install [docker](https://docs.docker.com/installation/ubuntulinux/) and [docker-compose](https://docs.docker.com/compose/install/).
 
-## Starting the Containers
-### Create the docker-compose.yml file
-Create a new empty folder named drupal-docker. Inside that folder, create a file named _docker-compose.yml_:
 
-```
-dnsdock:
-  image: tonistiigi/dnsdock
-  volumes:
-    - /var/run/docker.sock:/run/docker.sock
-  ports:
-    - 172.17.42.1:53:53/udp
-mysql:
-  image: mysql
-  command: mysqld --skip-name-resolve
-  dns: 172.17.42.1
-  environment:
-    - MYSQL_ROOT_PASSWORD=drupal
-    - MYSQL_USER=drupal
-    - MYSQL_PASSWORD=drupal
-    - MYSQL_DATABASE=drupal
-    - DNSDOCK_NAME=mysql
-    - DNSDOCK_IMAGE=mysql
-  expose:
-   - "3306"
-drupal:
-  image: unblibraries/drupal:apache
-  dns: 172.17.42.1
-  links:
-    - mysql:mysql
-  expose:
-   - "80"
-  ports:
-    - "80:80"
-  environment:
-    - MYSQL_ROOT_PASSWORD=drupal
-    - DRUPAL_DB_PASSWORD=drupal
-    - DNSDOCK_NAME=drupal
-    - DNSDOCK_IMAGE=drupal
-```
-
-### Starting the Stack
-Docker-compose can be started one of two ways : in the foreground and daemon mode. It is recommended that you start docker-compose in the foreground while learning, as it is the most verbose. 
-#### In the Foreground
-```
-> docker-compose up
-```
-Once started, the foreground process can be stopped with CONTROL-C.
-
-#### Daemon Mode
-This behaves more like a traditional background process and messages and output are not shown.
-```
-> docker-compose start
-```
-Once started, the docker containers can be monitored with:
-```
-> docker ps
-```
-Or stopped with:
-```
-> docker-compose stop
-```
 
 ## Persistence
 Docker-compose will store the files persistently for you until you issue `docker-compose rm`. They are stored in an internally managed path. The container disks will persist until you destroy the containers themselves.
