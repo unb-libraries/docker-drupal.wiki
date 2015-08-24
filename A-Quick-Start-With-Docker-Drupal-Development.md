@@ -1,10 +1,18 @@
 # A Quick Start With Docker Drupal Development
 
 ## Prerequisites
+### Docker?
+From [What is Docker](https://www.docker.com/whatisdocker)
+> Docker allows you to package an application with all of its dependencies into a standardized unit for software development. Docker containers wrap up a piece of software in a complete filesystem that contains everything it needs to run: code, runtime, system tools, system libraries – anything you can install on a server. This guarantees that it will always run the same, regardless of the environment it is running in.
+
+### OSX
 Ensure that [Docker Toolbox](https://www.docker.com/toolbox) is installed.
+### Linux
+Install [docker](https://docs.docker.com/installation/ubuntulinux/) and [docker-compose](https://docs.docker.com/compose/install/).
 
 ## Quick Start
-Create a new folder on your computer. Inside that folder, create a file named _docker-compose.yml_
+### Create the docker-compose.yml file
+Create a new empty folder named drupal-docker. Inside that folder, create a file named _docker-compose.yml_:
 
 ```
 dnsdock:
@@ -27,7 +35,7 @@ mysql:
   expose:
    - "3306"
 drupal:
-  build: drupal
+  image: unblibraries/drupal:apache
   dns: 172.17.42.1
   links:
     - mysql:mysql
@@ -42,17 +50,18 @@ drupal:
     - DNSDOCK_IMAGE=drupal
 ```
 
-Save the file.
-
-## Starting the Stack
+### Starting the Stack
 ```
 > docker-compose up
 ```
 
-## Stopping the Stack
+### Stopping the Stack
 CONTROL-C
 
-## Destroying and starting over
+### Destroying and starting over
 ```
 > docker-compose rm
 ```
+
+## Persistence
+Docker-compose will store the files persistently for you until you issue the `docker-compose rm`. They are stored in an interally managed path. If you wish to have the files quickly available, consider adding volume statements to the docker-compose.yml file that mounts local storage inside the container.
