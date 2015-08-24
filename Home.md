@@ -23,4 +23,4 @@ Ensure that [Docker Toolbox](https://www.docker.com/toolbox) is installed.
 Install [docker](https://docs.docker.com/installation/ubuntulinux/) and [docker-compose](https://docs.docker.com/compose/install/).
 
 ## Ready?
-Jump to [Getting Started](https://github.com/unb-libraries/docker-drupal/wiki/1.-Getting-Started).
+Jump to [Getting Started](https://github.com/unb-libraries/docker-drupal/wiki/1.-Getting-Started) or [The Really Really Really Quick Start Guide](https://github.com/unb-libraries/docker-drupal/wiki/0.-The-Really-Really-Really-Quick-Start-Guide)
