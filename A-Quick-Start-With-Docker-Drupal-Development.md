@@ -51,17 +51,36 @@ drupal:
 ```
 
 ### Starting the Stack
+Docker-compose can be started one of two ways : in the foreground and daemon mode. It is recommended that you start docker-compose in the foreground while learning, as it is the most verbose. 
+#### In the Foreground
 ```
 > docker-compose up
 ```
+Once started, the foreground process can be stopped with CONTROL-C.
 
-### Stopping the Stack
-CONTROL-C
+#### Daemon Mode
+This behaves more like a traditional background process and messages and output are not shown.
+```
+> docker-compose start
+```
+Once started, the docker containers can be monitored with:
+```
+> docker ps
+```
+Or stopped with:
+```
+> docker-compose stop
+```
+
+## Persistence
+Docker-compose will store the files persistently for you until you issue the `docker-compose rm`. They are stored in an internally managed path. The container disks will persist until you destroy the containers themselves.
 
 ### Destroying and starting over
 ```
 > docker-compose rm
+Going to remove drupaldev_drupal_1, drupaldev_mysql_1, drupaldev_dnsdock_1
+Are you sure? [yN] y
 ```
 
-## Persistence
-Docker-compose will store the files persistently for you until you issue the `docker-compose rm`. They are stored in an interally managed path. If you wish to have the files quickly available, consider adding volume statements to the docker-compose.yml file that mounts local storage inside the container.
+### Mounting Local Files Into Containers
+If you wish to have the files quickly available, consider adding volume statements to the docker-compose.yml file that mounts local storage inside the container.
