@@ -40,7 +40,7 @@ drupal:
     - DNSDOCK_IMAGE=drupal
 ```
 
-### All Options
+### Options
 Although the example file references the image `unblibraries/drupal:apache`, nginx can also be deployed by substituting the above for `unblibraries/drupal:nginx`.
 
 See the [README.md](https://github.com/unb-libraries/docker-drupal/blob/nginx/README.md) file for all options currently supported. 
