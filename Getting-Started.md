@@ -40,6 +40,11 @@ drupal:
     - DNSDOCK_IMAGE=drupal
 ```
 
+### All Options
+Although the example file references the image `unblibraries/drupal:apache`, nginx can also be deployed by substituting the above for `unblibraries/drupal:nginx`.
+
+See the [README.md](https://github.com/unb-libraries/docker-drupal/blob/nginx/README.md) file for all options currently supported. 
+
 ## Starting the Stack
 Docker-compose can be started one of two ways : in the foreground and daemon mode. It is recommended that you start docker-compose in the foreground while learning, as it is the most verbose. 
 ### In the Foreground
