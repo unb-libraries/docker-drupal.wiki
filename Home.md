@@ -1,4 +1,4 @@
-# A Quick Start With Docker Drupal Development
+# Quickstart : Docker Drupal Development
 ## Introduction
 This wiki provides a method to quickly get started with Drupal development in docker by using docker and docker-compose.
 
@@ -16,7 +16,7 @@ Ensure that [Docker Toolbox](https://www.docker.com/toolbox) is installed.
 ### Linux
 Install [docker](https://docs.docker.com/installation/ubuntulinux/) and [docker-compose](https://docs.docker.com/compose/install/).
 
-## Quick Start
+## Starting the Containers
 ### Create the docker-compose.yml file
 Create a new empty folder named drupal-docker. Inside that folder, create a file named _docker-compose.yml_:
 
