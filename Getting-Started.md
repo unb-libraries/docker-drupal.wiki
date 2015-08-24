@@ -1,4 +1,6 @@
 # Getting started
+Before proceeding, ensure that the [Prerequisites](https://github.com/unb-libraries/docker-drupal/wiki#Prerequisites) have been installed.
+
 ## Create the docker-compose.yml file
 Create a new empty folder named drupal-docker. Inside that folder, create a file named _docker-compose.yml_:
 
