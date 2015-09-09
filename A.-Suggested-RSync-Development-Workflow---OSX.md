@@ -18,7 +18,7 @@
 Linux docker-vm 4.0.9-boot2docker #1 SMP Thu Aug 13 03:05:44 UTC 2015 x86_64 GNU/Linux
 ```
 
-## Install RSync on VM
+## 2. Install RSync on VM
 ```
 docker-machine ssh docker-vm 'tce-load -wi rsync'
 ```
