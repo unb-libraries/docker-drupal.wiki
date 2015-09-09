@@ -23,5 +23,12 @@ Linux docker-vm 4.0.9-boot2docker #1 SMP Thu Aug 13 03:05:44 UTC 2015 x86_64 GNU
 docker-machine ssh docker-vm 'tce-load -wi rsync'
 ```
 
+## 3. Create a Persistent Volume Storage Path on the VM
+```
+docker-machine ssh docker-vsphere-js 'sudo mkdir /mnt/sda1/volume-data'
+docker-machine ssh docker-vsphere-js 'sudo chown docker:staff -R /mnt/sda1/volume-data'
+```
+
+
 ### Set up IDE to upload files on change
 [PHPSTORM](https://www.jetbrains.com/phpstorm/help/uploading-and-downloading-files.html#automaticUploadOnUpdate)
