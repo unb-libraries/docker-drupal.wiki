@@ -1,17 +1,17 @@
 # Suggested RSync Development Workflow - OSX
 
 ## 1. Setup Key-Based-Auth with boot2docker VM
-### Install ssh-copy-id
+#### Install ssh-copy-id
 ```> brew install ssh-copy-id```
 
-### Copy public key to boot2docker VM
+#### Copy public key to boot2docker VM
 ```
 > ssh-copy-id -i ~/.ssh/personal_key.pub docker@$(docker-machine ip docker-vm)
 ```
 (the password is 'tcuser')
 
 
-### Test Login
+#### Test Login
 ```
 > ssh docker@$(docker-machine ip docker-vm) 'uname -a'
 
