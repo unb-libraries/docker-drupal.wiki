@@ -25,8 +25,8 @@ docker-machine ssh docker-vm 'tce-load -wi rsync'
 
 ## 3. Create a Persistent Volume Storage Path on the VM
 ```
-docker-machine ssh docker-vsphere-js 'sudo mkdir /mnt/sda1/volume-data'
-docker-machine ssh docker-vsphere-js 'sudo chown docker:staff -R /mnt/sda1/volume-data'
+docker-machine ssh docker-vm 'sudo mkdir /mnt/sda1/volume-data'
+docker-machine ssh docker-vm 'sudo chown docker:staff -R /mnt/sda1/volume-data'
 ```
 
 
