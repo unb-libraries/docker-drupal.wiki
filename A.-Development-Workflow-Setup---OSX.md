@@ -1,6 +1,7 @@
 #
 
-* Copy your public key to VM authorized_keys ```
+* Copy your public key to VM authorized_keys
+```
 cat ~/.ssh/js_personal_key.pub | ssh docker@(docker-machine ip docker-vsphere-js) "cat >> /home/docker/.ssh/authorized_keys"
 ```
 
