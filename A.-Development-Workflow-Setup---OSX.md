@@ -1,8 +1,14 @@
 #
 
-* Copy your public key to VM authorized_keys
+##  Copy your public key to VM authorized_keys
 ```
-cat ~/.ssh/js_personal_key.pub | ssh docker@(docker-machine ip docker-vsphere-js) "cat >> /home/docker/.ssh/authorized_keys"
+cat ~/.ssh/js_personal_key.pub | ssh docker@(docker-machine ip docker-vm) "cat >> /home/docker/.ssh/authorized_keys"
+```
+Password is 'tcuser'
+
+### Test Login
+```
+ssh -i ~/.ssh/js_personal_key.pub docker@(docker-machine ip docker-vm)
 ```
 
 ## Install Rsync
@@ -16,7 +22,7 @@ docker-machine ssh docker-vm 'sudo echo "Subsystem sftp internal-sftp" | sudo te
 docker-machine ssh docker-vm 'sudo /usr/local/etc/init.d/openssh restart'
 ```
 
-## Add Root SSH Access
+## Add Root SSH Access From Your Key
 ```
 docker-machine ssh docker-vm 'sudo echo "PermitRootLogin yes" | sudo tee -a /usr/local/etc/ssh/sshd_config > /dev/null'
 docker-machine ssh docker-vm 'sudo /usr/local/etc/init.d/openssh restart'
