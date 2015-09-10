@@ -1,12 +1,16 @@
 #
-## Rsync
+## Copy your keys to VM
+
+
+## Install Rsync
 ```
 docker-machine ssh docker-vm 'tce-load -wi rsync'
 ```
 
-## sFTP
+## Enable sFTP
 ```
 docker-machine ssh docker-vm 'sudo echo "Subsystem sftp internal-sftp" | sudo tee -a /usr/local/etc/ssh/sshd_config > /dev/null'
+docker-machine ssh docker-vm 'sudo /usr/local/etc/init.d/openssh restart'
 ```
 
 ## Add Root SSH Access
