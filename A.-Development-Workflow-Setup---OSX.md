@@ -1,4 +1,4 @@
-#
+# A. Development Workflow Setup OSX
 
 ##  Copy your public key to VM authorized_keys
 ```
@@ -6,7 +6,7 @@ cat ~/.ssh/js_personal_key.pub | ssh docker@(docker-machine ip docker-vm) "cat >
 ```
 Password is 'tcuser'
 
-### Test Login
+### Test Key-Based Login
 ```
 ssh -i ~/.ssh/js_personal_key.pub docker@(docker-machine ip docker-vm)
 ```
