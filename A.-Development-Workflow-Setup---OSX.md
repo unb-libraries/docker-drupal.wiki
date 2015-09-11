@@ -2,13 +2,13 @@
 
 ##  Copy your public key to VM authorized_keys
 ```
-cat ~/.ssh/js_personal_key.pub | ssh docker@(docker-machine ip docker-vm) "cat >> /home/docker/.ssh/authorized_keys"
+cat ~/.ssh/js_personal_key.pub | ssh docker@$(docker-machine ip docker-vm) "cat >> /home/docker/.ssh/authorized_keys"
 ```
 Password is 'tcuser'
 
 ### Test Key-Based Login
 ```
-ssh -i ~/.ssh/js_personal_key.pub docker@(docker-machine ip docker-vm)
+ssh -i ~/.ssh/js_personal_key.pub docker@$(docker-machine ip docker-vm)
 ```
 
 ## Install Rsync
