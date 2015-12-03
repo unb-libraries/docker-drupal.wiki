@@ -1,5 +1,5 @@
-# A Really Really Really Quick Start Guide
-In a hurry? Not looking for long-winded explanations or nattering about how this all works?
+# The Really Really Really Quick Start Guide
+Using OSX? In a hurry? Not looking for long-winded explanations or nattering about how this all works?
 
 ## Prerequisites
 Before proceeding, ensure that the [Prerequisites](https://github.com/unb-libraries/docker-drupal/wiki#Prerequisites) have been installed.
