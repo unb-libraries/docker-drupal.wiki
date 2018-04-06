@@ -6,21 +6,6 @@ Before proceeding, ensure that the [Prerequisites](https://github.com/unb-librar
 
 ## Start
 
-### Init and Configure Docker-Machine (OSX)
-If you are using Docker Toolbox, you first may need to initialize a docker-machine VM. This only needs to be done once. 
-```
-# Initialize the VM
-> docker-machine create -d virtualbox docker-vm
-Creating VirtualBox VM...
-Creating SSH key...
-Starting VirtualBox VM...
-Starting VM...
-To see how to connect Docker to this machine, run: docker-machine env docker-vm
-
-# Configure docker/compose to use this machine as the running slave.
-> eval "$(docker-machine env docker-vm)"
-```
-
 ### Start the stack
 ```
 > git clone git://github.com/unb-libraries/docker-drupal.git drupal-docker-dev
@@ -29,11 +14,7 @@ To see how to connect Docker to this machine, run: docker-machine env docker-vm
 ```
 
 ### Access the stack
-```
-> docker-machine ip docker-vm
-192.168.99.100
-```
-Then, visit [http://192.168.99.100/](http://192.168.99.100/).
+Then, visit [http://localhost/](http://localhost/).
 
 ## Further Info
 Honestly, You really should read the entire documentation.
